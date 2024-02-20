@@ -1,5 +1,5 @@
 
-# Welcome to the Delicatessen wiki!
+# Bienvenidos a la wiki de la Webapp  Delicatessen!
 
 ## Instalacion
 1. Para correr el proyecto debemos desde la terminal de nuestro ordenador pararnos en la rama Delicatessen\src:
